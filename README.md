@@ -34,7 +34,7 @@ By the end of this lab, you will be able to:
 
 ---
 
-## Part A — Create the Project (15 mins)
+## Part A — Create the Project 
 
 1. Open **Unity Hub**
 2. Click **New Project**
@@ -48,7 +48,7 @@ By the end of this lab, you will be able to:
 
 ---
 
-## ⏱️ Part B — Create Player Object (20 mins)
+## ⏱️ Part B — Create Player Object 
 
 ### 1. Create Player
 
@@ -79,7 +79,7 @@ Set:
 
 ---
 
-## Part C — Player Movement Script (20 mins)
+## Part C — Player Movement Script 
 
 ### Create Scripts Folder
 
@@ -122,7 +122,7 @@ Drag PlayerMovement.cs → onto Player
 
 ---
 
-## Part D — Create UI (Health & Score) (20 mins)
+## Part D — Create UI (Health & Score) 
 
 ### Create Canvas
 
@@ -152,7 +152,7 @@ Anchor: Top-Right
 
 ---
 
-## ⏱️ Part E — Health System Script (25 mins)
+## ⏱️ Part E — Health System Script 
 
 ### Create Script: `PlayerHealth.cs`
 
@@ -287,7 +287,7 @@ Drag ScoreText → Score Text field
 
 ---
 
-## Part G — Obstacle Setup (20 mins)
+## Part G — Obstacle Setup
 
 ### Create Obstacle
 
