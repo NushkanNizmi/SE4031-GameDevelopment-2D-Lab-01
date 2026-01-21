@@ -48,7 +48,7 @@ By the end of this lab, you will be able to:
 
 ---
 
-## ⏱️ Part B — Create Player Object 
+## Part B — Create Player Object 
 
 ### 1. Create Player
 
@@ -152,7 +152,7 @@ Anchor: Top-Right
 
 ---
 
-## ⏱️ Part E — Health System Script 
+## Part E — Health System Script 
 
 ### Create Script: `PlayerHealth.cs`
 
