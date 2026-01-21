@@ -53,7 +53,7 @@ By the end of this lab, you will be able to:
 ### 1. Create Player
 
 Hierarchy → Right Click → Create Empty
-Rename to: Player
+→ Rename to: Player
 
 
 ---
@@ -61,7 +61,7 @@ Rename to: Player
 ### 2. Add Sprite
 
 Select Player → Inspector → Add Component → Sprite Renderer
-Choose any sprite (Square recommended)
+→ Choose any sprite (Square recommended)
 
 
 ---
@@ -134,7 +134,7 @@ Hierarchy → Right Click → UI → Canvas
 ### Create Health Text
 
 Canvas → Right Click → UI → Text - TextMeshPro
-Click "Import TMP Essentials" if asked
+→ Click "Import TMP Essentials" if asked
 
 
 Rename: `HealthText`  
@@ -283,7 +283,7 @@ Drag ScoreManager.cs → onto GameManager
 ### Link UI
 
 Select GameManager → ScoreManager component  
-Drag ScoreText → Score Text field
+→ Drag ScoreText → Score Text field
 
 ---
 
@@ -292,7 +292,7 @@ Drag ScoreText → Score Text field
 ### Create Obstacle
 
 Hierarchy → Right Click → 2D Object → Sprite → Square  
-Rename: Obstacle
+→ Rename: Obstacle
 
 ---
 
@@ -305,7 +305,7 @@ BoxCollider2D → Is Trigger
 ### Create Tag
 
 Inspector → Tag → Add Tag → create Obstacle  
-Assign tag to Obstacle
+→ Assign tag to Obstacle
 
 Move obstacle in front of the player.
 
